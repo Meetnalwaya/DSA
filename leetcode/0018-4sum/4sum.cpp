@@ -1,8 +1,8 @@
 // LeetCode 18. 4Sum
 // Difficulty: Medium
 // Language: C++
-// Submitted: 2026-11-29 03:58 UTC
-// Runtime: 20 ms | Memory: 17.4 MB
+// Submitted: 2026-12-12 05:57 UTC
+// Runtime: 20 ms | Memory: 17.6 MB
 // https://leetcode.com/problems/4sum/
 // ---
 
@@ -39,10 +39,12 @@ public:
                         e--;
                         s++;
 
-                        while (s < e && nums[s] == nums[s - 1])
+                        while (s < e && nums[s] == nums[s - 1]) {
                             s++;
-                        while (s < e && nums[e] == nums[e + 1])
+                        }
+                        while (s < e && nums[e] == nums[e + 1]) {
                             e--;
+                        }
                     }
                 }
             }
